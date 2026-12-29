@@ -126,6 +126,7 @@ def logo():
     cut(name_box, MAGENTA, "name-magenta.png", 480)
     cut(name_box, (255, 255, 255), "name-white.png", 720)
     full = cut(full_box, (255, 255, 255), "logo-white.png", 960)
+    cut((346, 140, 684, 480), (255, 255, 255), "emblem-white.png", 320)
 
     art.save(BRAND / "logo.jpg", quality=88, optimize=True)
     # Tab and home-screen icons: the MK mark in its chain ring.

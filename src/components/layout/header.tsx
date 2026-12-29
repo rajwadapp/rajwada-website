@@ -9,6 +9,18 @@ import { Sheet } from "@/components/sheet";
 import { Wordmark } from "@/components/brand/wordmark";
 import { SearchPanel } from "./search-panel";
 
+const iconOnBrand = "inline-flex size-11 items-center justify-center rounded-full text-ivory transition-colors hover:bg-ivory/15";
+
+/** The shop's logo laid out in one line: the MK emblem, then the name. */
+function Logo() {
+  return (
+    <span className="flex items-center gap-2.5 sm:gap-3">
+      <Wordmark art="emblemOnDark" alt="" preload className="h-11 w-auto sm:h-14" />
+      <Wordmark art="nameOnDark" alt="" preload className="h-8 w-auto sm:h-10" />
+    </span>
+  );
+}
+
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -21,50 +33,53 @@ export function Header() {
       >
         Skip to content
       </a>
-      <header className="fixed inset-x-0 top-3 z-40 px-3 sm:top-4 sm:px-6">
-        <div className="mx-auto grid h-14 max-w-7xl grid-cols-[1fr_auto_1fr] items-center rounded-full border border-espresso/10 bg-ivory/80 px-2 shadow-soft backdrop-blur-md sm:h-16 sm:px-4">
-          <div className="flex items-center">
-            <button type="button" className={`${btn.icon} lg:hidden`} aria-label="Open menu" onClick={() => setMenuOpen(true)}>
-              <Menu className="size-5" />
-            </button>
-            <nav aria-label="Primary" className="hidden lg:block">
-              <ul className="flex items-center gap-1">
-                {site.nav.map((item) => (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      className="rounded-full px-3.5 py-2 text-sm font-semibold text-espresso/80 transition-colors hover:bg-sand/60 hover:text-espresso"
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </nav>
-          </div>
-
-          <Link href="/" className="flex items-center rounded-full px-2 py-1" aria-label={`${site.name} home`}>
-            <Wordmark alt="" preload className="h-[34px] w-auto sm:h-10" />
+      <header className="on-dark fixed inset-x-0 top-0 z-40 bg-brand text-ivory shadow-lift">
+        <div className={`${container} flex h-16 items-center justify-between gap-4 sm:h-20`}>
+          <Link href="/" className="-ml-1 flex shrink-0 items-center rounded-lg p-1" aria-label={`${site.name} home`}>
+            <Logo />
           </Link>
 
-          <div className="flex items-center justify-end gap-0.5">
-            <button type="button" className={btn.icon} aria-label="Search" onClick={() => setSearchOpen(true)}>
+          <nav aria-label="Primary" className="hidden lg:block">
+            <ul className="flex items-center gap-8">
+              {site.nav.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="border-b-2 border-transparent py-2 text-[0.9375rem] font-semibold text-ivory transition-colors hover:border-ivory"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className="flex items-center gap-1 sm:gap-2">
+            <button type="button" className={iconOnBrand} aria-label="Search" onClick={() => setSearchOpen(true)}>
               <Search className="size-5" />
+            </button>
+            <Link href="/contact" className={`${btn.light} h-11 max-lg:hidden`}>
+              Visit the shop
+            </Link>
+            <button type="button" className={`${iconOnBrand} lg:hidden`} aria-label="Open menu" onClick={() => setMenuOpen(true)}>
+              <Menu className="size-6" />
             </button>
           </div>
         </div>
       </header>
 
       <Sheet open={menuOpen} onClose={() => setMenuOpen(false)} label="Menu">
-        <div className="rounded-b-3xl bg-ivory pb-8 shadow-lift">
-          <div className={`${container} flex h-20 items-center justify-between`}>
-            <Wordmark className="h-[34px] w-auto" />
-            <button type="button" className={btn.icon} aria-label="Close menu" onClick={() => setMenuOpen(false)}>
-              <X className="size-5" />
-            </button>
+        <div className="bg-ivory pb-8 shadow-lift">
+          <div className="on-dark bg-brand text-ivory">
+            <div className={`${container} flex h-16 items-center justify-between sm:h-20`}>
+              <Logo />
+              <button type="button" className={iconOnBrand} aria-label="Close menu" onClick={() => setMenuOpen(false)}>
+                <X className="size-6" />
+              </button>
+            </div>
           </div>
           <nav aria-label="Mobile" className={container}>
-            <ul className="divide-y divide-line border-y border-line">
+            <ul className="divide-y divide-line border-b border-line">
               {[...site.nav, { href: "/contact", label: "Contact" }].map((item) => (
                 <li key={item.href}>
                   <Link

@@ -17,6 +17,7 @@
   "logos": {
     "name": { "src": "/brand/name-magenta.png", "width": 480, "height": 141 },
     "nameOnDark": { "src": "/brand/name-white.png", "width": 720, "height": 212 },
+    "emblemOnDark": { "src": "/brand/emblem-white.png", "width": 299, "height": 308 },
     "logoOnDark": { "src": "/brand/logo-white.png", "width": 952, "height": 648 }
   }
 }

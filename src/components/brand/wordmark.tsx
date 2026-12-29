@@ -2,7 +2,7 @@ import Image from "next/image";
 import brand from "@/data/brand.json";
 
 type Props = {
-  /** "name": magenta lettering for light backgrounds. "nameOnDark" / "logoOnDark": white, for magenta. */
+  /** "name": magenta lettering for light backgrounds. "nameOnDark" / "emblemOnDark" / "logoOnDark": white, for magenta. */
   art?: keyof typeof brand.logos;
   /** Size classes, e.g. "h-8 w-auto". */
   className?: string;

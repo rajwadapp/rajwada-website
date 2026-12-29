@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { Wordmark } from "@/components/brand/wordmark";
 import { ProductVisual } from "@/components/product-visual";
 import { photos } from "@/lib/brand-photos";
 import { site } from "@/lib/site";
@@ -12,8 +11,7 @@ export function Hero() {
       <div className="satin on-dark relative isolate overflow-hidden rounded-[2rem] text-ivory sm:rounded-[2.5rem]">
         <div className="grid items-center gap-12 px-6 pt-12 pb-10 sm:px-12 sm:pt-16 lg:grid-cols-[1fr_1.05fr] lg:gap-6 lg:py-20 xl:px-16">
           <div className="rise max-w-xl">
-            <Wordmark art="nameOnDark" preload className="h-12 w-auto sm:h-16" />
-            <p className="mt-8 flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-ivory uppercase">
+            <p className="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-ivory uppercase">
               <span className="h-px w-8 bg-silver/70" aria-hidden />
               MI Road, Jaipur
             </p>
