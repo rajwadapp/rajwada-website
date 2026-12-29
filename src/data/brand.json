@@ -1,0 +1,22 @@
+{
+  "name": "Rajwada Jewellers",
+  "tagline": "Royal elegance, timeless sparkle",
+  "description": "Bridal, party and everyday jewellery from MI Road, Jaipur. Moissanite and zircon, American diamond, kundan and meenakari, sent across India and worldwide.",
+  "phone": "+91 92511 84413",
+  "instagram": "rajwadafashionjewelleryjaipur",
+  "website": "https://rajwadajewellersjaipur.com",
+  "address": {
+    "shop": "Shop No. 54G, Saraogi Mansion",
+    "street": "MI Road",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India"
+  },
+  "policiesUpdated": "29 December 2026",
+  "colors": { "background": "#f6efe7", "tint": "#e2cbc1" },
+  "logos": {
+    "name": { "src": "/brand/name-magenta.png", "width": 480, "height": 141 },
+    "nameOnDark": { "src": "/brand/name-white.png", "width": 720, "height": 212 },
+    "logoOnDark": { "src": "/brand/logo-white.png", "width": 952, "height": 648 }
+  }
+}

@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@import "./brand.css";
+
+@theme {
+  /* Cards sit flat: a hairline edge, not a drop shadow. Real elevation (drawer, menus) uses shadow-lift. */
+  --shadow-soft: 0 0 0 1px var(--color-line);
+  --shadow-lift: 0 2px 4px rgb(43 13 27 / 0.05), 0 22px 44px -22px rgb(43 13 27 / 0.3);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --font-display: var(--font-heading), "Bodoni 72", Didot, Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-body), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-num: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-cream);
+  color: var(--color-espresso);
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 7rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-cream);
+}
+
+::selection {
+  background: var(--color-blush);
+  color: var(--color-espresso);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-clay);
+  outline-offset: 3px;
+}
+
+/* Bodoni Moda's automatic optical sizing thins its hairlines to almost nothing at heading sizes
+   (the "M" breaks apart). A fixed text-size cut keeps the Didone contrast but holds every
+   stroke together at any size. */
+.font-display {
+  font-optical-sizing: none;
+  font-variation-settings: "opsz" 14;
+}
+
+/* ---------- Brand ---------- */
+
+/* Magenta satin, after the logo: a deep-to-bright magenta base with soft diagonal sheens and folds.
+   Pure gradients (no images, no SVG ids), so it can repeat anywhere and costs nothing to load. */
+.satin {
+  background-color: var(--color-clay);
+  background-image:
+    radial-gradient(70% 60% at 88% 0%, rgb(255 255 255 / 0.12), transparent 60%),
+    linear-gradient(
+      118deg,
+      transparent 0 18%,
+      rgb(255 255 255 / 0.09) 24%,
+      transparent 31%,
+      transparent 44%,
+      rgb(43 13 27 / 0.22) 52%,
+      transparent 60%,
+      rgb(255 255 255 / 0.07) 68%,
+      transparent 76%,
+      rgb(43 13 27 / 0.18) 86%,
+      transparent 94%
+    ),
+    linear-gradient(150deg, #cb0c78 0%, #b80a6c 38%, #960858 70%, #7d0648 100%);
+}
+
+/* On magenta or plum the default clay focus ring disappears: switch to ivory. */
+.on-dark :focus-visible {
+  outline-color: var(--color-ivory);
+}
+
+/* ---------- Motion ---------- */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 0.8s var(--ease-out-soft) both;
+  }
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 40%;
+    }
+    /* Grid cards: --i (0-3, the column) shifts each card's range a little so a row ripples in. */
+    .reveal-card {
+      animation-range: entry calc(var(--i, 0) * 6%) entry calc(40% + var(--i, 0) * 6%);
+    }
+  }
+}
+
+/* A photo that is being replaced fades away on top of its successor. */
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fade-out {
+    animation: fade-out 0.5s ease-out forwards;
+  }
+}
+
+/* ---------- Sheets (native <dialog>) ---------- */
+
+.sheet {
+  margin: 0;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+}
+.sheet::backdrop {
+  background: rgb(43 13 27 / 0);
+}
+.sheet[open]::backdrop {
+  background: rgb(43 13 27 / 0.4);
+}
+.sheet-top {
+  inset: 0 0 auto 0;
+  width: 100vw;
+  translate: 0 -100%;
+}
+.sheet[open] {
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sheet,
+  .sheet::backdrop {
+    transition:
+      translate 0.4s var(--ease-out-soft),
+      background-color 0.4s ease,
+      display 0.4s allow-discrete,
+      overlay 0.4s allow-discrete;
+  }
+  @starting-style {
+    .sheet-top[open] {
+      translate: 0 -100%;
+    }
+    .sheet[open]::backdrop {
+      background: rgb(43 13 27 / 0);
+    }
+  }
+}
+
+/* Accordion marker */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+html:has(dialog.sheet[open]) {
+  overflow: hidden;
+}
+
+/* Codes and phone numbers: one clean number face with even (tabular), lining digits. */
+@utility num {
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -0.01em;
+}

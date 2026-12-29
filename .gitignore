@@ -1,0 +1,14 @@
+# The shop's original photos: kept on the computer only.
+/source-photos/
+
+/node_modules/
+/.next/
+/out/
+*.tsbuildinfo
+next-env.d.ts
+
+.DS_Store
+npm-debug.log*
+.env*
+.vercel
+__pycache__/

@@ -1,0 +1,18 @@
+/* Brand colours. The magenta is sampled from the shop's logo. */
+@theme {
+  --color-cream: #f6efe7;
+  --color-ivory: #fffbf7;
+  --color-sand: #efe0d8;
+  --color-sand-deep: #e2cbc1;
+  --color-line: #e8d6cd;
+  --color-espresso: #2b0d1b;
+  --color-muted: #6c5262;
+  /* The exact logo magenta: logo, buttons and large shapes (4.7:1 with ivory, only 4.3:1 on cream). */
+  --color-brand: #d90d80;
+  /* The same magenta, deeper, so small text on cream and sand passes 4.5:1. */
+  --color-clay: #b80a6c;
+  --color-clay-dark: #6f0640;
+  --color-blush: #f7c9df;
+  /* Fine rules on magenta. */
+  --color-silver: #d3cdd2;
+}

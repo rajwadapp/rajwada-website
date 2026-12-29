@@ -1,0 +1,488 @@
+{
+ "blush-necklace": {
+  "width": 760,
+  "height": 760,
+  "widths": [
+   320,
+   640,
+   760
+  ]
+ },
+ "bridal-green-centre": {
+  "width": 1080,
+  "height": 1080,
+  "widths": [
+   320,
+   640,
+   1080
+  ]
+ },
+ "choker-red": {
+  "width": 730,
+  "height": 730,
+  "widths": [
+   320,
+   640,
+   730
+  ]
+ },
+ "bridal-green-drops": {
+  "width": 600,
+  "height": 600,
+  "widths": [
+   320,
+   600
+  ]
+ },
+ "bridal-green-drops-2": {
+  "width": 600,
+  "height": 600,
+  "widths": [
+   320,
+   600
+  ]
+ },
+ "bridal-gold-tone": {
+  "width": 640,
+  "height": 640,
+  "widths": [
+   320,
+   640
+  ]
+ },
+ "bridal-gold-tone-2": {
+  "width": 640,
+  "height": 800,
+  "widths": [
+   320,
+   640
+  ]
+ },
+ "kundan-green-strands": {
+  "width": 822,
+  "height": 822,
+  "widths": [
+   320,
+   640,
+   822
+  ]
+ },
+ "kundan-flowers": {
+  "width": 900,
+  "height": 828,
+  "widths": [
+   320,
+   640,
+   900
+  ]
+ },
+ "kundan-flowers-2": {
+  "width": 720,
+  "height": 720,
+  "widths": [
+   320,
+   640,
+   720
+  ]
+ },
+ "kundan-green-pendant": {
+  "width": 775,
+  "height": 775,
+  "widths": [
+   320,
+   640,
+   775
+  ]
+ },
+ "kundan-green-pendant-2": {
+  "width": 400,
+  "height": 400,
+  "widths": [
+   320,
+   400
+  ]
+ },
+ "kundan-pale-green": {
+  "width": 640,
+  "height": 640,
+  "widths": [
+   320,
+   640
+  ]
+ },
+ "kundan-pale-green-2": {
+  "width": 640,
+  "height": 920,
+  "widths": [
+   320,
+   640
+  ]
+ },
+ "ad-gold-drops": {
+  "width": 450,
+  "height": 450,
+  "widths": [
+   320,
+   450
+  ]
+ },
+ "ad-flower-drop": {
+  "width": 450,
+  "height": 450,
+  "widths": [
+   320,
+   450
+  ]
+ },
+ "ad-fringe": {
+  "width": 460,
+  "height": 460,
+  "widths": [
+   320,
+   460
+  ]
+ },
+ "ad-tassel": {
+  "width": 734,
+  "height": 734,
+  "widths": [
+   320,
+   640,
+   734
+  ]
+ },
+ "ad-tassel-2": {
+  "width": 734,
+  "height": 1280,
+  "widths": [
+   320,
+   640,
+   734
+  ]
+ },
+ "ad-leaf": {
+  "width": 650,
+  "height": 650,
+  "widths": [
+   320,
+   650
+  ]
+ },
+ "ad-leaf-2": {
+  "width": 562,
+  "height": 562,
+  "widths": [
+   320,
+   562
+  ]
+ },
+ "ad-green-pendant": {
+  "width": 722,
+  "height": 722,
+  "widths": [
+   320,
+   640,
+   722
+  ]
+ },
+ "hasli-blue-flower": {
+  "width": 830,
+  "height": 801,
+  "widths": [
+   320,
+   640,
+   830
+  ]
+ },
+ "hasli-blue-drops": {
+  "width": 875,
+  "height": 835,
+  "widths": [
+   320,
+   640,
+   875
+  ]
+ },
+ "hasli-green-peacock": {
+  "width": 820,
+  "height": 820,
+  "widths": [
+   320,
+   640,
+   820
+  ]
+ },
+ "hasli-red-almond": {
+  "width": 825,
+  "height": 825,
+  "widths": [
+   320,
+   640,
+   825
+  ]
+ },
+ "hasli-red-flower": {
+  "width": 860,
+  "height": 860,
+  "widths": [
+   320,
+   640,
+   860
+  ]
+ },
+ "hasli-white-blue": {
+  "width": 763,
+  "height": 763,
+  "widths": [
+   320,
+   640,
+   763
+  ]
+ },
+ "hasli-green": {
+  "width": 950,
+  "height": 820,
+  "widths": [
+   320,
+   640,
+   950
+  ]
+ },
+ "hasli-maroon": {
+  "width": 816,
+  "height": 816,
+  "widths": [
+   320,
+   640,
+   816
+  ]
+ },
+ "long-green-bead": {
+  "width": 840,
+  "height": 840,
+  "widths": [
+   320,
+   640,
+   840
+  ]
+ },
+ "temple-pendant": {
+  "width": 910,
+  "height": 910,
+  "widths": [
+   320,
+   640,
+   910
+  ]
+ },
+ "long-two-row": {
+  "width": 808,
+  "height": 808,
+  "widths": [
+   320,
+   640,
+   808
+  ]
+ },
+ "long-two-row-2": {
+  "width": 808,
+  "height": 925,
+  "widths": [
+   320,
+   640,
+   808
+  ]
+ },
+ "bangles-clear": {
+  "width": 570,
+  "height": 570,
+  "widths": [
+   320,
+   570
+  ]
+ },
+ "bangles-flower": {
+  "width": 734,
+  "height": 734,
+  "widths": [
+   320,
+   640,
+   734
+  ]
+ },
+ "bangles-wide": {
+  "width": 775,
+  "height": 775,
+  "widths": [
+   320,
+   640,
+   775
+  ]
+ },
+ "bangles-rectangle": {
+  "width": 715,
+  "height": 715,
+  "widths": [
+   320,
+   640,
+   715
+  ]
+ },
+ "bangles-square": {
+  "width": 730,
+  "height": 725,
+  "widths": [
+   320,
+   640,
+   730
+  ]
+ },
+ "bracelets-three": {
+  "width": 673,
+  "height": 673,
+  "widths": [
+   320,
+   673
+  ]
+ },
+ "bracelet-maroon": {
+  "width": 740,
+  "height": 740,
+  "widths": [
+   320,
+   640,
+   740
+  ]
+ },
+ "earrings-hoop": {
+  "width": 760,
+  "height": 760,
+  "widths": [
+   320,
+   640,
+   760
+  ]
+ },
+ "earrings-green": {
+  "width": 650,
+  "height": 650,
+  "widths": [
+   320,
+   650
+  ]
+ },
+ "tikka-purple": {
+  "width": 460,
+  "height": 460,
+  "widths": [
+   320,
+   460
+  ]
+ },
+ "tikka-gold-tone": {
+  "width": 460,
+  "height": 460,
+  "widths": [
+   320,
+   460
+  ]
+ },
+ "tikka-blue": {
+  "width": 440,
+  "height": 416,
+  "widths": [
+   320,
+   440
+  ]
+ },
+ "nath-green": {
+  "width": 610,
+  "height": 610,
+  "widths": [
+   320,
+   610
+  ]
+ },
+ "nath-bead": {
+  "width": 625,
+  "height": 608,
+  "widths": [
+   320,
+   625
+  ]
+ },
+ "nath-colours": {
+  "width": 546,
+  "height": 512,
+  "widths": [
+   320,
+   546
+  ]
+ },
+ "hero-main": {
+  "width": 810,
+  "height": 1349,
+  "widths": [
+   320,
+   640,
+   810
+  ]
+ },
+ "hero-second": {
+  "width": 650,
+  "height": 750,
+  "widths": [
+   320,
+   650
+  ]
+ },
+ "hero-small": {
+  "width": 690,
+  "height": 655,
+  "widths": [
+   320,
+   690
+  ]
+ },
+ "highlight-bridal": {
+  "width": 735,
+  "height": 919,
+  "widths": [
+   320,
+   640,
+   735
+  ]
+ },
+ "highlight-hasli": {
+  "width": 688,
+  "height": 860,
+  "widths": [
+   320,
+   688
+  ]
+ },
+ "highlight-bangles": {
+  "width": 620,
+  "height": 775,
+  "widths": [
+   320,
+   620
+  ]
+ },
+ "wholesale-main": {
+  "width": 630,
+  "height": 840,
+  "widths": [
+   320,
+   630
+  ]
+ },
+ "shop-front": {
+  "width": 430,
+  "height": 620,
+  "widths": [
+   320,
+   430
+  ]
+ }
+}
