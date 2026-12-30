@@ -18,8 +18,7 @@ export default function PrivacyPolicyPage() {
       <Section title="This website">
         <p>
           This website has no accounts and takes no payments, and it does not use cookies, advertising or tracking. The search box and filters
-          work inside your browser. Your cart is saved only in your own browser, on your device, until you clear it. If you type your name, city
-          or a note on the cart page, it goes into the WhatsApp message you send us and is not saved on this website. The company that hosts the website may keep short
+          work inside your browser. Your cart is saved only in your own browser, on your device, until you clear it. The company that hosts the website may keep short
           technical records of visits, such as IP addresses, to keep it running and secure.
         </p>
       </Section>
@@ -27,7 +26,7 @@ export default function PrivacyPolicyPage() {
         <p>We receive:</p>
         <ul>
           <li>your WhatsApp name and phone number</li>
-          <li>the pieces in your cart and the details you typed with them, if you send them</li>
+          <li>the pieces in your cart, if you send them</li>
           <li>the messages, photos and other files you send us</li>
           <li>anything you choose to tell us for an order, such as a delivery address</li>
         </ul>

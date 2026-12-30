@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRef, useState } from "react";
 import { clearCart, countPieces, removeFromCart, useCart } from "@/lib/cart";
 import { cartUrl, contactLinks, site } from "@/lib/site";
-import { btn, field, h1 } from "@/lib/ui";
+import { btn, h1 } from "@/lib/ui";
 import { WhatsAppIcon } from "@/components/brand/whatsapp-icon";
 import { ProductVisual } from "@/components/product-visual";
 import { Quantity } from "./quantity";
@@ -14,9 +14,6 @@ const textButton = "py-2 text-sm font-semibold text-muted underline-offset-4 hov
 export function CartView() {
   const cart = useCart();
   const title = useRef<HTMLHeadingElement>(null);
-  const [name, setName] = useState("");
-  const [city, setCity] = useState("");
-  const [note, setNote] = useState("");
   const [opened, setOpened] = useState(false);
   const pieces = countPieces(cart);
 
@@ -92,32 +89,10 @@ export function CartView() {
 
           <section aria-labelledby="send-title" className="lg:sticky lg:top-28 lg:self-start">
             <h2 id="send-title" className="font-display text-2xl">
-              Your details
+              Ask for the price
             </h2>
-            <p className="mt-2 text-sm text-muted">You can leave these empty. They only go into your WhatsApp message.</p>
-            <div className="mt-5 space-y-4">
-              <label className={field.label}>
-                Name
-                <input className={`${field.input} text-base font-normal`} value={name} onChange={(e) => setName(e.target.value)} maxLength={60} autoComplete="name" />
-              </label>
-              <label className={field.label}>
-                City or country for delivery
-                <input className={`${field.input} text-base font-normal`} value={city} onChange={(e) => setCity(e.target.value)} maxLength={60} autoComplete="address-level2" />
-              </label>
-              <label className={field.label}>
-                Anything else
-                <textarea
-                  className={`${field.input} text-base font-normal`}
-                  rows={3}
-                  value={note}
-                  onChange={(e) => setNote(e.target.value)}
-                  maxLength={400}
-                  placeholder="Such as a colour, a size or the date you need it"
-                />
-              </label>
-            </div>
             <a
-              href={cartUrl(cart, { name, city, note })}
+              href={cartUrl(cart)}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setOpened(true)}
