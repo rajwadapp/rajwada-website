@@ -14,11 +14,14 @@ function linkFor(pathname: string) {
   return whatsappUrl();
 }
 
-/** A WhatsApp chat button fixed to the corner of every page. */
+/** A WhatsApp chat button fixed to the corner of every page except the cart. */
 export function WhatsAppFloat() {
+  const pathname = usePathname();
+  // The cart has its own WhatsApp button, which this one would cover on a phone.
+  if (pathname.split("/")[1] === "cart") return null;
   return (
     <a
-      href={linkFor(usePathname())}
+      href={linkFor(pathname)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp (opens in a new tab)"

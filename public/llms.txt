@@ -1,6 +1,6 @@
 # Rajwada Jewellers
 
-Jewellery shop in Jaipur, India. This website shows a selection of pieces. It has no prices and takes no orders: customers ask about a piece on WhatsApp, quoting its code (RJ-01 and so on).
+Jewellery shop in Jaipur, India. This website shows a selection of pieces. It has no prices and takes no payments: customers add pieces to a cart and send the list on WhatsApp, where the shop replies with the price. Each piece has a code (RJ-01 and so on).
 
 - Address: Shop No. 54G, Saraogi Mansion, MI Road, Jaipur, Rajasthan, India
 - Phone and WhatsApp: +91 92511 84413

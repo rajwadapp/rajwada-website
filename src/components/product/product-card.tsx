@@ -1,8 +1,7 @@
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import type { Product } from "@/lib/types";
-import { enquiryUrl } from "@/lib/site";
-import { WhatsAppIcon } from "@/components/brand/whatsapp-icon";
+import { CardAddToCart } from "@/components/cart/add-to-cart";
 import { ProductVisual } from "@/components/product-visual";
 
 export function ProductCard({ product, priority }: { product: Product; priority?: boolean }) {
@@ -20,15 +19,7 @@ export function ProductCard({ product, priority }: { product: Product; priority?
             className="aspect-square w-full transition-transform duration-700 ease-[var(--ease-out-soft)] group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
           />
         </div>
-        <a
-          href={enquiryUrl(product)}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label={`Ask about ${product.name} on WhatsApp (opens in a new tab)`}
-          className="absolute right-3 bottom-3 z-10 inline-flex h-11 items-center gap-1.5 rounded-full bg-espresso px-4 text-sm font-semibold text-ivory shadow-soft transition-[background-color,transform] hover:bg-clay motion-safe:active:scale-95"
-        >
-          <WhatsAppIcon className="size-4" /> Ask
-        </a>
+        <CardAddToCart product={product} />
       </div>
       <div className="mt-4 flex flex-1 flex-col px-1">
         <p className="text-xs font-semibold text-muted">

@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowRight, Menu, Search, X } from "lucide-react";
+import { ArrowRight, Menu, Search, ShoppingBag, X } from "lucide-react";
+import { countPieces, useCart } from "@/lib/cart";
 import { site } from "@/lib/site";
 import { btn, container } from "@/lib/ui";
 import { Sheet } from "@/components/sheet";
@@ -16,8 +17,22 @@ function Logo() {
   return (
     <span className="flex items-center gap-2.5 sm:gap-3">
       <Wordmark art="emblemOnDark" alt="" preload className="h-11 w-auto sm:h-14" />
-      <Wordmark art="nameOnDark" alt="" preload className="h-8 w-auto sm:h-10" />
+      <Wordmark art="nameOnDark" alt="" preload className="h-6 w-auto min-[360px]:h-8 sm:h-10" />
     </span>
+  );
+}
+
+function CartLink() {
+  const pieces = countPieces(useCart());
+  return (
+    <Link href="/cart" className={`${iconOnBrand} relative`} aria-label={pieces ? `Cart, ${pieces} ${pieces === 1 ? "piece" : "pieces"}` : "Cart"}>
+      <ShoppingBag className="size-5" />
+      {pieces > 0 && (
+        <span className="num absolute top-0.5 right-0 flex h-5 min-w-5 items-center justify-center rounded-full bg-ivory px-1 text-xs font-bold text-clay-dark" aria-hidden>
+          {pieces > 99 ? "99+" : pieces}
+        </span>
+      )}
+    </Link>
   );
 }
 
@@ -34,7 +49,7 @@ export function Header() {
         Skip to content
       </a>
       <header className="on-dark fixed inset-x-0 top-0 z-40 bg-brand text-ivory shadow-lift">
-        <div className={`${container} flex h-16 items-center justify-between gap-4 sm:h-20`}>
+        <div className={`${container} flex h-16 items-center justify-between gap-1 max-[359px]:px-3 min-[400px]:gap-4 sm:h-20`}>
           <Link href="/" className="-ml-1 flex shrink-0 items-center rounded-lg p-1" aria-label={`${site.name} home`}>
             <Logo />
           </Link>
@@ -54,10 +69,11 @@ export function Header() {
             </ul>
           </nav>
 
-          <div className="flex items-center gap-1 sm:gap-2">
+          <div className="flex items-center min-[400px]:gap-1 sm:gap-2">
             <button type="button" className={iconOnBrand} aria-label="Search" onClick={() => setSearchOpen(true)}>
               <Search className="size-5" />
             </button>
+            <CartLink />
             <Link href="/contact" className={`${btn.light} h-11 max-lg:hidden`}>
               Visit the shop
             </Link>

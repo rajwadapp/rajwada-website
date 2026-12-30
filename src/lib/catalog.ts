@@ -58,6 +58,9 @@ export function getProducts(query: ProductQuery = {}) {
 
 export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
 
+const byCode = new Map(products.map((p) => [p.code, p]));
+export const getProductByCode = (code: string) => byCode.get(code);
+
 /** Up to four others: the same collection first, then the featured ones. */
 export function getRelated(product: Product) {
   const others = products.filter((p) => p.code !== product.code);

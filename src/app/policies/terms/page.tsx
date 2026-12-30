@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Terms",
-  description: `Terms for using the ${site.name} website, which shows our jewellery and does not take orders.`,
+  description: `Terms for using the ${site.name} website, which shows our jewellery and lets you send us a list of pieces on WhatsApp.`,
   path: "/policies/terms",
 });
 
@@ -14,8 +14,9 @@ export default function TermsPage() {
     <PolicyPage title="Terms" current="/policies/terms" intro="A few plain points about using this website.">
       <Section title="What this website is for">
         <p>
-          This website shows a selection of our jewellery. You cannot buy or pay on it. To buy a piece, talk to us on WhatsApp, by phone or at
-          the shop, and we will agree the price and the details with you there.
+          This website shows a selection of our jewellery. You can add pieces to a cart and send it to us on WhatsApp. That is a request, not
+          a confirmed order, and you cannot pay on this website. An order is agreed only when we have settled the price and the details with you on
+          WhatsApp, by phone or at the shop.
         </p>
       </Section>
       <Section title="Photos and availability">

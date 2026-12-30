@@ -237,12 +237,12 @@ export type FaqItem = { q: string; a: string };
 /** The home FAQ as plain data: rendered by `Faq` and emitted as FAQPage JSON-LD from the same list. */
 export const FAQS: FaqItem[] = [
   {
-    q: "How do I ask about a piece?",
-    a: "Open the piece and tap Ask on WhatsApp. Your message already has its name and code, so we know exactly which one you mean. You can also call us or come to the shop.",
+    q: "How do I order?",
+    a: "Tap Add to cart on the pieces you like, open the cart and tap Send on WhatsApp. Your message has every piece, its code and how many you want. We reply with the price and agree the payment and delivery with you there. You can also call us or come to the shop.",
   },
   {
     q: "Where can I see the prices?",
-    a: "Prices are not on this website. Send us the code of the piece on WhatsApp and we will tell you the price and whether it is available.",
+    a: "Prices are not on this website. Send us your cart, or the code of a piece, on WhatsApp and we will tell you the price and whether it is available.",
   },
   {
     q: "Do you send outside Jaipur?",
@@ -250,7 +250,7 @@ export const FAQS: FaqItem[] = [
   },
   {
     q: "Do you take wholesale orders?",
-    a: "Yes. Tell us which pieces you like and how many you need.",
+    a: "Yes. Add the pieces to your cart, set how many you need of each, and send it to us on WhatsApp.",
   },
   {
     q: "What does AD mean?",

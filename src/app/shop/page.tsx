@@ -14,7 +14,7 @@ export default function ShopPage() {
       <header className="max-w-2xl pt-6 pb-12 sm:pt-10">
         <p className={eyebrow}>Every piece</p>
         <h1 className={`${h1} mt-3`}>Shop all</h1>
-        <p className="mt-4 text-lg text-muted">Filter by collection or colour, or search for a code. Ask us on WhatsApp about any piece you like.</p>
+        <p className="mt-4 text-lg text-muted">Filter by collection or colour, or search for a code. Add the pieces you like to your cart and send it to us on WhatsApp for the price.</p>
       </header>
       <CatalogResults basePath="/shop" />
     </div>

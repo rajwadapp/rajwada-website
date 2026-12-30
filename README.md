@@ -1,6 +1,6 @@
 # Rajwada Jewellers website
 
-A display-only website for the shop: no cart, prices, login, forms or cookies. Every "Ask on WhatsApp" button opens a chat with the piece's name and code filled in. Built with Next.js as plain static files.
+A website for the shop with no prices, payment, login or cookies. Customers add pieces to a cart, which is saved in their own browser (`src/lib/cart.ts`), and "Send on WhatsApp" opens a chat with the whole list filled in (`cartUrl` in `src/lib/site.ts`). "Ask on WhatsApp" does the same for one piece. Built with Next.js as plain static files.
 
 ## Work on it
 
