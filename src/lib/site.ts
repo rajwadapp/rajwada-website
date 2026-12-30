@@ -42,15 +42,18 @@ export const contactLinks = {
   map: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${site.name}, ${site.addressLine}`)}`,
 };
 
-/** WhatsApp link for one piece: its name, code and page. */
-export function enquiryUrl(piece: { name: string; code: string; slug: string }) {
+/** WhatsApp link for one piece. The page link goes last, so WhatsApp shows the piece's photo with the message. */
+export function enquiryUrl(piece: { name: string; code: string; slug: string; category: { name: string } }) {
   return whatsappUrl(
     [
-      `Hi ${site.name}! I'd like to ask about this piece:`,
-      `• ${piece.name}`,
-      `• Code: ${piece.code}`,
-      `• Link: ${pageUrl(`/products/${piece.slug}`)}`,
-      "Please share the price and availability.",
+      `Namaste ${site.name}! I'd like to ask about this piece:`,
+      "",
+      `*${piece.name}*`,
+      `Code: ${piece.code}`,
+      `Collection: ${piece.category.name}`,
+      "Price: please share the price and availability",
+      "",
+      pageUrl(`/products/${piece.slug}`),
     ].join("\n"),
   );
 }

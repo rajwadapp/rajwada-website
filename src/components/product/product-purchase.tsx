@@ -19,7 +19,7 @@ export function ProductPurchase({ product }: { product: Product }) {
           </a>
         </div>
         <p className="text-sm text-muted">
-          Your message will have the name and code in it. Or call us on{" "}
+          Your message will have this piece&apos;s name, code and link in it. We reply with the price. Or call us on{" "}
           <a href={contactLinks.phone} className="inline-block py-1 font-semibold whitespace-nowrap text-clay underline-offset-4 hover:underline num">
             {site.phone}
           </a>
